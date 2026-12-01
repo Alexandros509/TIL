@@ -21,9 +21,9 @@
 | TypeScript | 08-typescript | 프론트엔드 심화 (TypeScript) | 2 |
 | React & Next.js | 09-react | 프론트엔드 응용 (React/Next.js) | 3 |
 | Backend | 10-backend | 백엔드 아키텍처 & API 설계 | 0 |
-| LLM | 11-llm | LLM 프롬프트 엔지니어링 | 4 |
+| LLM | 11-llm | LLM 프롬프트 엔지니어링 | 5 |
 | RAG | 12-rag | RAG 파이프라인 설계 | 6 |
-| Workflow | 13-workflow | 워크플로우 오케스트레이션 | 1 |
+| Workflow | 13-workflow | 워크플로우 오케스트레이션 | 2 |
 | LLMOps | 14-llmops | LLMOps | 0 |
 | 특강 | 특강 | 특강 (정규식·PostgreSQL 함수·NumPy/Pandas·Streamlit·Tailwind·Supabase·node:test 등, 트랙과 함께) | 4 |
 | Linux | - | 교안 밖 (방과 후·자습) | 0 |
@@ -100,6 +100,7 @@
 - [2026-10-07 Next.js 동작 원리·프로젝트 구축·JSX/TSX](./2026/10/20261007%20TIL.md)
 
 ### LLM
+- [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
 - [2026-09-22 JS 연산자·제어문·객체 리터럴](./2026/09/20260922%20TIL.md)
 - [2026-09-21 Node.js 환경과 JS 기초](./2026/09/20260921%20TIL.md)
 - [2026-09-14 HTML·LLM 한계와 메시지 구조](./2026/09/20260914%20TIL.md)
@@ -114,6 +115,7 @@
 - [2026-11-12 RAG 개념·파이프라인·임베딩·유사도·청킹·검색 고도화](./2026/11/20261112%20TIL.md)
 
 ### Workflow
+- [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
 - [2026-11-30 워크플로우 오케스트레이션과 LangGraph 기초](./2026/11/20261130%20TIL.md)
 
 ### 특강
@@ -345,6 +347,7 @@
 - [2026-09-09 ACID · LangChain · SSE](./2026/09/20260909%20TIL.md)
 
 ### LangGraph
+- [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
 - [2026-11-30 워크플로우 오케스트레이션과 LangGraph 기초](./2026/11/20261130%20TIL.md)
 
 ### Lasso
@@ -468,6 +471,9 @@
 ### Re-ranking
 - [2026-11-18 Re-ranking·맥락 압축·Query 변환·RAG 평가](./2026/11/20261118%20TIL.md)
 
+### ReAct
+- [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
+
 ### React
 - [2026-10-08 React 컴포넌트·Props·이벤트·useRef·Key](./2026/10/20261008%20TIL.md)
 - [2026-10-07 Next.js 동작 원리·프로젝트 구축·JSX/TSX](./2026/10/20261007%20TIL.md)
@@ -521,6 +527,9 @@
 ### Selector
 - [2026-09-16 CSS 선택자·박스 모델·Flexbox](./2026/09/20260916%20TIL.md)
 
+### Self-Correction
+- [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
+
 ### Semantic
 - [2026-09-15 Form·시멘틱·CSS 기초](./2026/09/20260915%20TIL.md)
 
@@ -538,6 +547,9 @@
 
 ### Subquery
 - [2026-09-08 서브쿼리 기초](./2026/09/20260908%20TIL.md)
+
+### Tool Calling
+- [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
 
 ### Transformer
 - [2026-09-01 어텐션 메커니즘과 트랜스포머](./2026/09/20260901%20TIL.md)
