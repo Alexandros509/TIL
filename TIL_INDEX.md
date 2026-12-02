@@ -21,9 +21,9 @@
 | TypeScript | 08-typescript | 프론트엔드 심화 (TypeScript) | 2 |
 | React & Next.js | 09-react | 프론트엔드 응용 (React/Next.js) | 3 |
 | Backend | 10-backend | 백엔드 아키텍처 & API 설계 | 0 |
-| LLM | 11-llm | LLM 프롬프트 엔지니어링 | 5 |
+| LLM | 11-llm | LLM 프롬프트 엔지니어링 | 6 |
 | RAG | 12-rag | RAG 파이프라인 설계 | 6 |
-| Workflow | 13-workflow | 워크플로우 오케스트레이션 | 2 |
+| Workflow | 13-workflow | 워크플로우 오케스트레이션 | 3 |
 | LLMOps | 14-llmops | LLMOps | 0 |
 | 특강 | 특강 | 특강 (정규식·PostgreSQL 함수·NumPy/Pandas·Streamlit·Tailwind·Supabase·node:test 등, 트랙과 함께) | 4 |
 | Linux | - | 교안 밖 (방과 후·자습) | 0 |
@@ -100,6 +100,7 @@
 - [2026-10-07 Next.js 동작 원리·프로젝트 구축·JSX/TSX](./2026/10/20261007%20TIL.md)
 
 ### LLM
+- [2026-12-02 Reducer와 MCP 서버·클라이언트](./2026/12/20261202%20TIL.md)
 - [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
 - [2026-09-22 JS 연산자·제어문·객체 리터럴](./2026/09/20260922%20TIL.md)
 - [2026-09-21 Node.js 환경과 JS 기초](./2026/09/20260921%20TIL.md)
@@ -115,6 +116,7 @@
 - [2026-11-12 RAG 개념·파이프라인·임베딩·유사도·청킹·검색 고도화](./2026/11/20261112%20TIL.md)
 
 ### Workflow
+- [2026-12-02 Reducer와 MCP 서버·클라이언트](./2026/12/20261202%20TIL.md)
 - [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
 - [2026-11-30 워크플로우 오케스트레이션과 LangGraph 기초](./2026/11/20261130%20TIL.md)
 
@@ -257,6 +259,9 @@
 ### FastAPI
 - [2026-09-22 Docker · FastAPI MSA · EC2](./AWS_Afterschool/20260922%20AWS.md)
 
+### FastMCP
+- [2026-12-02 Reducer와 MCP 서버·클라이언트](./2026/12/20261202%20TIL.md)
+
 ### Flexbox
 - [2026-09-17 Flexbox·Grid·CSS 스타일링](./2026/09/20260917%20TIL.md)
 - [2026-09-16 CSS 선택자·박스 모델·Flexbox](./2026/09/20260916%20TIL.md)
@@ -347,6 +352,7 @@
 - [2026-09-09 ACID · LangChain · SSE](./2026/09/20260909%20TIL.md)
 
 ### LangGraph
+- [2026-12-02 Reducer와 MCP 서버·클라이언트](./2026/12/20261202%20TIL.md)
 - [2026-12-01 자가 수정 루프와 Tool Calling](./2026/12/20261201%20TIL.md)
 - [2026-11-30 워크플로우 오케스트레이션과 LangGraph 기초](./2026/11/20261130%20TIL.md)
 
@@ -367,6 +373,9 @@
 
 ### MAE
 - [2026-08-26 선형 회귀 모델과 오차 평가지표, 경사하강법과 옵티마이저](./2026/08/20260826%20TIL.md)
+
+### MCP
+- [2026-12-02 Reducer와 MCP 서버·클라이언트](./2026/12/20261202%20TIL.md)
 
 ### MSA
 - [2026-09-22 Docker · FastAPI MSA · EC2](./AWS_Afterschool/20260922%20AWS.md)
@@ -480,6 +489,9 @@
 
 ### Rebase
 - [2026-08-04 Git 스테이징, 커밋, 변경 복구, 브랜치 관리 및 원격 저장소 동기화](./2026/08/20260804%20TIL.md)
+
+### Reducer
+- [2026-12-02 Reducer와 MCP 서버·클라이언트](./2026/12/20261202%20TIL.md)
 
 ### Regex
 - [2026-09-18 파이썬 정규 표현식](./Python_Afterschool/20260918%20Python.md)
